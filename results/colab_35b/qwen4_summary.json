@@ -1,0 +1,114 @@
+{
+  "ruler13_16k_qwen4.jsonl": {
+    "prompt_count": 104,
+    "overall_accuracy": 0.9615,
+    "decode_key_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 0.875,
+      "qa_2": 0.625,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_qwen4.jsonl": {
+    "prompt_count": 39,
+    "overall_accuracy": 0.9808,
+    "decode_key_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 0.75,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 1.0,
+      "vt": 1.0
+    }
+  },
+  "nolima_32k_qwen4.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.56,
+    "decode_key_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.56
+    }
+  },
+  "mrcr_32k_qwen4.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.9942,
+    "decode_key_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 0.9831,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 1.0
+    }
+  },
+  "lbv2_qwen4.jsonl": {
+    "prompt_count": 16,
+    "overall_accuracy": 0.375,
+    "decode_key_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "Code Repository Understanding|easy": 1.0,
+      "Long In-context Learning|easy": 1.0,
+      "Long In-context Learning|hard": 1.0,
+      "Long-dialogue History Understanding|hard": 0.0,
+      "Multi-Document QA|easy": 0.0,
+      "Multi-Document QA|hard": 0.0,
+      "Single-Document QA|easy": 0.3333,
+      "Single-Document QA|hard": 0.0
+    }
+  },
+  "ppl_qwen4_128k.json": {
+    "dense": {
+      "0-4K": {
+        "nll": 1.4007510267625654,
+        "ppl": 4.058246674483611,
+        "tokens": 8190
+      },
+      "4K-16K": {
+        "nll": 2.421693153679371,
+        "ppl": 11.264916411702634,
+        "tokens": 24576
+      },
+      "16K-32K": {
+        "nll": 2.088692808523774,
+        "ppl": 8.074353536655023,
+        "tokens": 32768
+      },
+      "32K-64K": {
+        "nll": 2.4267392437905073,
+        "ppl": 11.321903855977334,
+        "tokens": 65536
+      },
+      "64K-128K": {
+        "nll": 2.4376642387360334,
+        "ppl": 11.446273731491559,
+        "tokens": 131072
+      },
+      "overall": {
+        "nll": 2.3574180329149113,
+        "ppl": 10.5636412365951,
+        "tokens": 262142
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3.5-4B-Base",
+  "hardware": "NVIDIA L4 (Google Colab)",
+  "docs": 4,
+  "layers": 8,
+  "seq_len": 16384,
+  "rows": [
+    {"p": 0.75, "mode": "ZHA", "key_share_pct": 0.88, "total_vec_pct": 0.88, "out_mse": 0.046323, "cos_sim": 0.95998},
+    {"p": 0.75, "mode": "ZHA-V", "key_share_pct": 0.88, "total_vec_pct": 2.21, "out_mse": 0.007258, "cos_sim": 0.98964},
+    {"p": 0.75, "mode": "ZHA-V+head_p", "key_share_pct": 1.21, "total_vec_pct": 2.83, "out_mse": 0.004700, "cos_sim": 0.99292},
+    {"p": 0.85, "mode": "ZHA", "key_share_pct": 2.86, "total_vec_pct": 2.86, "out_mse": 0.016397, "cos_sim": 0.98513},
+    {"p": 0.85, "mode": "ZHA-V", "key_share_pct": 2.86, "total_vec_pct": 5.24, "out_mse": 0.002901, "cos_sim": 0.99591},
+    {"p": 0.85, "mode": "ZHA-V+head_p", "key_share_pct": 3.01, "total_vec_pct": 5.48, "out_mse": 0.002292, "cos_sim": 0.99616},
+    {"p": 0.90, "mode": "ZHA", "key_share_pct": 5.77, "total_vec_pct": 5.77, "out_mse": 0.007148, "cos_sim": 0.99325},
+    {"p": 0.90, "mode": "ZHA-V", "key_share_pct": 5.77, "total_vec_pct": 9.02, "out_mse": 0.001361, "cos_sim": 0.99808},
+    {"p": 0.90, "mode": "ZHA-V+head_p", "key_share_pct": 5.98, "total_vec_pct": 9.32, "out_mse": 0.001165, "cos_sim": 0.99809},
+    {"p": 0.95, "mode": "ZHA", "key_share_pct": 13.55, "total_vec_pct": 13.55, "out_mse": 0.001816, "cos_sim": 0.99818},
+    {"p": 0.95, "mode": "ZHA-V", "key_share_pct": 13.55, "total_vec_pct": 18.06, "out_mse": 0.000409, "cos_sim": 0.99942},
+    {"p": 0.95, "mode": "ZHA-V+head_p", "key_share_pct": 13.85, "total_vec_pct": 18.39, "out_mse": 0.000373, "cos_sim": 0.99937}
+  ]
+}

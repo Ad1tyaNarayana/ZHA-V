@@ -1,0 +1,83 @@
+[
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "dense",
+    "seq_len": 16384,
+    "gen_tokens": 64,
+    "ttft_s": 5.862319940999441,
+    "decode_tok_per_s": 2.9682198057011373,
+    "decode_tpot_ms": 336.9022732343723
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "dense",
+    "seq_len": 32768,
+    "gen_tokens": 64,
+    "ttft_s": 2.1062364600002184,
+    "decode_tok_per_s": 17.283534698888133,
+    "decode_tpot_ms": 57.85853515625661
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "dense",
+    "seq_len": 65536,
+    "gen_tokens": 64,
+    "ttft_s": 4.688990239000304,
+    "decode_tok_per_s": 17.2077236313641,
+    "decode_tpot_ms": 58.11343914062661
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "flat_qsa",
+    "seq_len": 16384,
+    "gen_tokens": 64,
+    "ttft_s": 3.766059447999396,
+    "decode_tok_per_s": 14.555533282988245,
+    "decode_tpot_ms": 68.70239520311827
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "flat_qsa",
+    "seq_len": 32768,
+    "gen_tokens": 64,
+    "ttft_s": 11.630940234999798,
+    "decode_tok_per_s": 12.645030208063714,
+    "decode_tpot_ms": 79.082452437504
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "flat_qsa",
+    "seq_len": 65536,
+    "gen_tokens": 64,
+    "ttft_s": 41.93206558699967,
+    "decode_tok_per_s": 12.092560804652797,
+    "decode_tpot_ms": 82.69547006248956
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "zhav_triton_gqa",
+    "seq_len": 16384,
+    "gen_tokens": 64,
+    "ttft_s": 8.451143008000145,
+    "decode_tok_per_s": 7.1414221984037045,
+    "decode_tpot_ms": 140.02813056249863
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "zhav_triton_gqa",
+    "seq_len": 32768,
+    "gen_tokens": 64,
+    "ttft_s": 29.08998560300006,
+    "decode_tok_per_s": 10.030239580032763,
+    "decode_tpot_ms": 99.698515875005
+  },
+  {
+    "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+    "config": "zhav_triton_gqa",
+    "seq_len": 65536,
+    "gen_tokens": 64,
+    "ttft_s": 110.43700618999992,
+    "decode_tok_per_s": 9.373195271343805,
+    "decode_tpot_ms": 106.68720442187407
+  }
+]

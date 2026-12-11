@@ -1,0 +1,140 @@
+{
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition (Colab G4, 95GB)",
+  "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+  "step2_c4_matched_n325": {
+    "name": "step2_c4_matched_n325",
+    "router_ckpt": "runs/ckpt_35b_c4l6r16/router.pt",
+    "n": 325,
+    "config_a": "zhav mean_ref (p=0.80)",
+    "config_b": "zha matched (p=0.86)",
+    "mean_a": 0.87,
+    "mean_b": 0.932308,
+    "diff_pts": -6.23,
+    "ci95_pts": [-9.31, -3.31],
+    "perm_p": 0.00009,
+    "wins_a": 4,
+    "ties": 291,
+    "losses_a": 30,
+    "decode_key_a_pct": 0.379,
+    "decode_tv_a_pct": 1.1792,
+    "decode_key_b_pct": 1.0322,
+    "decode_tv_b_pct": 1.0322,
+    "calib": {
+      "target_tv": 0.010912918760448207,
+      "chosen_p": 0.86,
+      "chosen_tv": 0.010283824879179556,
+      "probes": [
+        {"p": 0.88, "decode_total_vec": 0.01376776006411416},
+        {"p": 0.84, "decode_total_vec": 0.007772149569877351},
+        {"p": 0.86, "decode_total_vec": 0.010283824879179556},
+        {"p": 0.87, "decode_total_vec": 0.011712656893467427}
+      ]
+    }
+  },
+  "step3_c8_128k": {
+    "router_ckpt": "runs/ckpt_35b_c8l3r4/router.pt",
+    "ppl_10docs": {
+      "p": 0.95,
+      "num_docs": 10,
+      "seq_len": 131072,
+      "n_4k_chunks": 256,
+      "zha": {
+        "0-4K": 6.2844,
+        "4K-16K": 8.4574,
+        "16K-32K": 7.2099,
+        "32K-64K": 8.6722,
+        "64K-128K": 8.3999,
+        "overall": 8.237332968303333,
+        "key_share": 0.14084055566180545,
+        "total_vec_share": 0.14084055566180545
+      },
+      "zhav_meanref": {
+        "0-4K": 6.2799,
+        "4K-16K": 8.466,
+        "16K-32K": 7.2128,
+        "32K-64K": 8.6794,
+        "64K-128K": 8.4068,
+        "overall": 8.243426994411742,
+        "key_share": 0.13633469754428507,
+        "total_vec_share": 0.16280711075784732
+      },
+      "nll_diff_zhav_minus_zha": 0.0007395202289568665,
+      "nll_ci95": [0.0003662139533204041, 0.0011051673039646395],
+      "nll_perm_p": 0.00011999880001199988,
+      "zhav_better_chunks": 96
+    },
+    "ruler128k": {
+      "name": "step3_c8_128k_n65",
+      "n": 65,
+      "config_a": "zhav mean_ref C8 (p=0.95)",
+      "config_b": "zha C8 (p=0.95)",
+      "mean_a": 0.984615,
+      "mean_b": 0.969231,
+      "diff_pts": 1.54,
+      "ci95_pts": [0.0, 4.62],
+      "perm_p": 1.0,
+      "wins_a": 1,
+      "ties": 64,
+      "losses_a": 0,
+      "decode_key_a_pct": 8.8777,
+      "decode_tv_a_pct": 11.6753,
+      "decode_key_b_pct": 9.1853,
+      "decode_tv_b_pct": 9.1853
+    }
+  },
+  "step4_c8_250m": {
+    "training": {
+      "chunk": 8,
+      "levels": 3,
+      "refs": 4,
+      "tokens": 250000000,
+      "total_steps": 476,
+      "approx_tok_per_s": 15717,
+      "val_at_0": {
+        "per_level_kl": {
+          "8": 0.4205648748204112,
+          "64": 0.5536039937287569,
+          "512": 0.5905716564506293
+        },
+        "sum_kl": 1.5647405249997974
+      },
+      "val_at_end": {
+        "per_level_kl": {
+          "8": 0.13323770714923738,
+          "64": 0.26447814824059607,
+          "512": 0.3099487703293562
+        },
+        "sum_kl": 0.7076646257191896
+      }
+    },
+    "matched_n325": {
+      "name": "step4_c8_250m_matched_n325",
+      "n": 325,
+      "config_a": "zhav mean_ref C8-250M (p=0.80)",
+      "config_b": "zha C8-250M matched (p=0.85)",
+      "mean_a": 0.888923,
+      "mean_b": 0.918462,
+      "diff_pts": -2.95,
+      "ci95_pts": [-5.22, -0.72],
+      "perm_p": 0.01309,
+      "wins_a": 4,
+      "ties": 305,
+      "losses_a": 16,
+      "decode_key_a_pct": 1.4459,
+      "decode_tv_a_pct": 2.725,
+      "decode_key_b_pct": 2.7825,
+      "decode_tv_b_pct": 2.7825,
+      "calib": {
+        "target_tv": 0.027012665110969482,
+        "chosen_p": 0.85,
+        "chosen_tv": 0.027465024524881514,
+        "probes": [
+          {"p": 0.88, "decode_total_vec": 0.03760196993295725},
+          {"p": 0.84, "decode_total_vec": 0.02507865637032309},
+          {"p": 0.86, "decode_total_vec": 0.03067268641459039},
+          {"p": 0.85, "decode_total_vec": 0.027465024524881514}
+        ]
+      }
+    }
+  }
+}

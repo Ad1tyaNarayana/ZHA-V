@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-4B-Base",
+  "hardware": "NVIDIA A100-SXM4-80GB (Google Colab)",
+  "suite": "ruler16k_frozen",
+  "shard": "0/4",
+  "p": 0.90,
+  "prompts_per_task": 6,
+  "note": "Exact decode_residual_nodes and decode_total_vec_share live in the Google Drive JSONL files (runs/gate0_s04/ and runs/gate0_ablation/).",
+  "rows": [
+    {"variant": "zha_090", "label": "ZHA (baseline)", "cwe": 0.95, "niah_distractor": 0.8333, "decode_key_pct": 3.31},
+    {"variant": "zhav_all_g1", "label": "ZHA-V (all, g=1.0)", "cwe": 0.9667, "niah_distractor": 0.5556, "decode_key_pct": 2.63},
+    {"variant": "zhav_l0_g1", "label": "ZHA-V (L0, g=1.0)", "cwe": 0.8833, "niah_distractor": 0.7778, "decode_key_pct": 3.07},
+    {"variant": "zhav_l1_g05", "label": "ZHA-V (L<=1, g=0.5)", "cwe": 0.90, "niah_distractor": 0.8333, "decode_key_pct": 3.04}
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "nolima_32k_dense.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.36,
+    "decode_key_share": 1.0,
+    "decode_total_vec_share": null,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.36
+    }
+  },
+  "nolima_32k_flat_qsa.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.4,
+    "decode_key_share": 0.062935,
+    "decode_total_vec_share": 0.062935,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.4
+    }
+  },
+  "nolima_32k_zha_p95.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.36,
+    "decode_key_share": 0.053602,
+    "decode_total_vec_share": 0.053602,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.36
+    }
+  },
+  "nolima_32k_zhav_p95.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.36,
+    "decode_key_share": 0.050427,
+    "decode_total_vec_share": 0.083297,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.36
+    }
+  },
+  "nolima_32k_zhav_meanref_p95.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.28,
+    "decode_key_share": 0.050155,
+    "decode_total_vec_share": 0.082852,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.28
+    }
+  },
+  "nolima_32k_zha_p85.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.32,
+    "decode_key_share": 0.00631,
+    "decode_total_vec_share": 0.00631,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.32
+    }
+  },
+  "nolima_32k_zhav_meanref_p85.jsonl": {
+    "prompt_count": 25,
+    "overall_accuracy": 0.2,
+    "decode_key_share": 0.004958,
+    "decode_total_vec_share": 0.01578,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "nolima_32k": 0.2
+    }
+  },
+  "mrcr_32k_dense.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.8951,
+    "decode_key_share": 1.0,
+    "decode_total_vec_share": null,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 1.0,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 0.6858
+    }
+  },
+  "mrcr_32k_flat_qsa.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.8951,
+    "decode_key_share": 0.098016,
+    "decode_total_vec_share": 0.098016,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 1.0,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 0.6858
+    }
+  },
+  "mrcr_32k_zha_p95.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.8436,
+    "decode_key_share": 0.045185,
+    "decode_total_vec_share": 0.045185,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 0.9978,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 0.5336
+    }
+  },
+  "mrcr_32k_zhav_p95.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.84,
+    "decode_key_share": 0.042149,
+    "decode_total_vec_share": 0.066,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 0.9978,
+      "mrcr_4needle": 0.9825,
+      "mrcr_8needle": 0.5396
+    }
+  },
+  "mrcr_32k_zhav_meanref_p95.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.8949,
+    "decode_key_share": 0.04197,
+    "decode_total_vec_share": 0.065833,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 0.9994,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 0.6858
+    }
+  }
+}

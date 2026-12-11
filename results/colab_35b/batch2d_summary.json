@@ -1,0 +1,392 @@
+{
+  "ruler13_16k_c8l3r4_zhav_meanref_p95.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.9872,
+    "decode_key_share": 0.108035,
+    "decode_total_vec_share": 0.139165,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 0.8333,
+      "vt": 1.0
+    }
+  },
+  "ruler13_16k_c8l3r4_zha_p80.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.9231,
+    "decode_key_share": 0.018678,
+    "decode_total_vec_share": 0.018678,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.8333,
+      "niah_multikey_3": 0.6667,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 0.6667,
+      "qa_2": 0.8333,
+      "vt": 1.0
+    }
+  },
+  "ruler13_16k_c8l3r4_zhav_meanref_p80.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.8846,
+    "decode_key_share": 0.016501,
+    "decode_total_vec_share": 0.031908,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.8333,
+      "niah_multikey_3": 0.3333,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 0.8333,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 0.6667,
+      "qa_2": 0.8333,
+      "vt": 1.0
+    }
+  },
+  "mrcr_32k_c8l3r4_zhav_meanref_p95.jsonl": {
+    "prompt_count": 18,
+    "overall_accuracy": 0.8428,
+    "decode_key_share": 0.096355,
+    "decode_total_vec_share": 0.120819,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "mrcr_2needle": 1.0,
+      "mrcr_4needle": 0.9995,
+      "mrcr_8needle": 0.5287
+    }
+  },
+  "ruler13_64k_zha_p80.jsonl": {
+    "prompt_count": 26,
+    "overall_accuracy": 0.8231,
+    "decode_key_share": 0.002301,
+    "decode_total_vec_share": 0.002301,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 0.95,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.5,
+      "niah_multikey_3": 0.0,
+      "niah_multiquery": 0.875,
+      "niah_multivalue": 0.875,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 0.5,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_zhav_meanref_p80.jsonl": {
+    "prompt_count": 26,
+    "overall_accuracy": 0.8731,
+    "decode_key_share": 0.00152,
+    "decode_total_vec_share": 0.006308,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 0.85,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.5,
+      "niah_multikey_3": 0.5,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 0.5,
+      "vt": 1.0
+    }
+  },
+  "lbv2_dense.jsonl": {
+    "prompt_count": 16,
+    "overall_accuracy": 0.375,
+    "decode_key_share": 1.0,
+    "decode_total_vec_share": null,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "Code Repository Understanding|easy": 1.0,
+      "Long In-context Learning|easy": 1.0,
+      "Long In-context Learning|hard": 0.5,
+      "Long-dialogue History Understanding|hard": 0.0,
+      "Multi-Document QA|easy": 0.0,
+      "Multi-Document QA|hard": 0.0,
+      "Single-Document QA|easy": 0.0,
+      "Single-Document QA|hard": 0.5
+    }
+  },
+  "bpb_comparison.json": {
+    "sample_source": "emozilla/pg19:test",
+    "sample_bytes": 120000,
+    "qwen3_6": {
+      "vocab_size": 248077,
+      "tokens": 29991,
+      "bytes_per_token": 4.0012,
+      "bpb": {
+        "dense": {
+          "overall": 0.72914,
+          "64K-128K": 0.7588
+        },
+        "sink_local": {
+          "overall": 1.03935,
+          "64K-128K": 1.18176
+        },
+        "flat_qsa": {
+          "overall": 0.7338,
+          "64K-128K": 0.76581
+        },
+        "zha": {
+          "overall": 0.73013,
+          "64K-128K": 0.75989
+        },
+        "zhav": {
+          "overall": 0.7297,
+          "64K-128K": 0.75947
+        },
+        "zhav_ada": {
+          "overall": 0.72994,
+          "64K-128K": 0.7596
+        },
+        "zhav_headp": {
+          "overall": 0.73107,
+          "64K-128K": 0.76114
+        }
+      }
+    },
+    "qwen4": {
+      "vocab_size": 248320,
+      "tokens": 29991,
+      "bytes_per_token": 4.0012,
+      "bpb": {
+        "dense": {
+          "overall": 0.85,
+          "64K-128K": 0.87894
+        }
+      }
+    }
+  },
+  "roofline_35b.json": {
+    "hardware": "H100_SXM5",
+    "crossovers": {
+      "zhav_c4l6r16_vs_dense": 131072,
+      "zhav_c4l6r16_vs_flat_qsa": null,
+      "zhav_c8l3r4_vs_dense": 65536,
+      "zhav_c8l3r4_vs_flat_qsa": 524288
+    },
+    "curves": {
+      "dense_roofline": [
+        {
+          "seq_len": 16384,
+          "latency_ms": 0.02041024
+        },
+        {
+          "seq_len": 32768,
+          "latency_ms": 0.03241755428571428
+        },
+        {
+          "seq_len": 65536,
+          "latency_ms": 0.056432182857142854
+        },
+        {
+          "seq_len": 131072,
+          "latency_ms": 0.10446143999999999
+        },
+        {
+          "seq_len": 262144,
+          "latency_ms": 0.2005199542857143
+        },
+        {
+          "seq_len": 524288,
+          "latency_ms": 0.3926369828571429
+        },
+        {
+          "seq_len": 1048576,
+          "latency_ms": 0.7769836342857142
+        },
+        {
+          "seq_len": 4194304,
+          "latency_ms": 3.0869169828571428
+        },
+        {
+          "seq_len": 10000000,
+          "latency_ms": 7.350093211428571
+        }
+      ],
+      "flat_qsa_roofline": [
+        {
+          "seq_len": 16384,
+          "latency_ms": 0.0169
+        },
+        {
+          "seq_len": 32768,
+          "latency_ms": 0.018283177142857144
+        },
+        {
+          "seq_len": 65536,
+          "latency_ms": 0.021466354285714286
+        },
+        {
+          "seq_len": 131072,
+          "latency_ms": 0.027832708571428572
+        },
+        {
+          "seq_len": 262144,
+          "latency_ms": 0.040663382857142855
+        },
+        {
+          "seq_len": 524288,
+          "latency_ms": 0.0676267657142857
+        },
+        {
+          "seq_len": 1048576,
+          "latency_ms": 0.12155353142857142
+        },
+        {
+          "seq_len": 4194304,
+          "latency_ms": 0.44511412571428577
+        },
+        {
+          "seq_len": 10000000,
+          "latency_ms": 1.0422714285714287
+        }
+      ],
+      "zha_c4l6r16_roofline": [
+        {
+          "seq_len": 16384,
+          "latency_ms": 0.06906638183593751
+        },
+        {
+          "seq_len": 32768,
+          "latency_ms": 0.07002945320600834
+        },
+        {
+          "seq_len": 65536,
+          "latency_ms": 0.07479612790069248
+        },
+        {
+          "seq_len": 131072,
+          "latency_ms": 0.08547866661590622
+        },
+        {
+          "seq_len": 262144,
+          "latency_ms": 0.10771424299526045
+        },
+        {
+          "seq_len": 524288,
+          "latency_ms": 0.15493558804461977
+        },
+        {
+          "seq_len": 1048576,
+          "latency_ms": 0.2514995886930802
+        },
+        {
+          "seq_len": 4194304,
+          "latency_ms": 0.8111418992050925
+        },
+        {
+          "seq_len": 10000000,
+          "latency_ms": 1.8175790852770073
+        }
+      ],
+      "zhav_c4l6r16_roofline": [
+        {
+          "seq_len": 16384,
+          "latency_ms": 0.07406638183593751
+        },
+        {
+          "seq_len": 32768,
+          "latency_ms": 0.07557404614798806
+        },
+        {
+          "seq_len": 65536,
+          "latency_ms": 0.082240924746537
+        },
+        {
+          "seq_len": 131072,
+          "latency_ms": 0.09658967897708423
+        },
+        {
+          "seq_len": 262144,
+          "latency_ms": 0.12589877845442493
+        },
+        {
+          "seq_len": 524288,
+          "latency_ms": 0.18676763789798306
+        },
+        {
+          "seq_len": 1048576,
+          "latency_ms": 0.3096628806389281
+        },
+        {
+          "seq_len": 4194304,
+          "latency_ms": 1.0181264081067458
+        },
+        {
+          "seq_len": 10000000,
+          "latency_ms": 2.2848479553449828
+        }
+      ],
+      "zhav_c8l3r4_roofline": [
+        {
+          "seq_len": 16384,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 32768,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 65536,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 131072,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 262144,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 524288,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 1048576,
+          "latency_ms": 0.04279902343749999
+        },
+        {
+          "seq_len": 4194304,
+          "latency_ms": 0.04285653259478972
+        },
+        {
+          "seq_len": 10000000,
+          "latency_ms": 0.044554656820596505
+        }
+      ]
+    }
+  }
+}

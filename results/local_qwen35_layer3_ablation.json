@@ -1,0 +1,303 @@
+{
+  "source_teacher": "doc0_layer3.pt",
+  "layer": 3,
+  "kv_heads": 4,
+  "query_heads": 16,
+  "seq_len": 16384,
+  "eval_queries": 27,
+  "cal_queries": 27,
+  "regimes": {
+    "unit_iid": [
+      {
+        "p": 0.75,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.009571566142725328,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.009571566142725328,
+        "output_mse": 0.00013119263167027384,
+        "cosine_similarity": 0.8803717494010925
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.007714065830455753,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.007714065830455753,
+        "output_mse": 0.00016254860383924097,
+        "cosine_similarity": 0.9183032512664795
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.007714065830455753,
+        "mean_residual_nodes": 96.86111111111111,
+        "total_vec_share": 0.018251653014106525,
+        "output_mse": 4.207609163131565e-05,
+        "cosine_similarity": 0.9493484497070312
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.011622472127422104,
+        "mean_residual_nodes": 118.7199074074074,
+        "total_vec_share": 0.024538092858898474,
+        "output_mse": 1.3954273526906036e-05,
+        "cosine_similarity": 0.9622282981872559
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.03001917939584903,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.03001917939584903,
+        "output_mse": 4.077544144820422e-05,
+        "cosine_similarity": 0.9466972351074219
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.02430464616835158,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.02430464616835158,
+        "output_mse": 5.169279393157922e-05,
+        "cosine_similarity": 0.9668600559234619
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.02430464616835158,
+        "mean_residual_nodes": 175.96527777777777,
+        "total_vec_share": 0.04344803028410488,
+        "output_mse": 1.9216233340557665e-05,
+        "cosine_similarity": 0.9776794910430908
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.018941668043338987,
+        "mean_residual_nodes": 151.86574074074073,
+        "total_vec_share": 0.035463246878311566,
+        "output_mse": 9.782364031707402e-06,
+        "cosine_similarity": 0.9713771939277649
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.059164003980933424,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.059164003980933424,
+        "output_mse": 1.709232856228482e-05,
+        "cosine_similarity": 0.9723446369171143
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.04795050426499801,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.04795050426499801,
+        "output_mse": 1.958025313797407e-05,
+        "cosine_similarity": 0.9851330518722534
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.04795050426499801,
+        "mean_residual_nodes": 244.75925925925927,
+        "total_vec_share": 0.07457803314489711,
+        "output_mse": 7.262756298587192e-06,
+        "cosine_similarity": 0.9898304343223572
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.03643480818589508,
+        "mean_residual_nodes": 220.61805555555554,
+        "total_vec_share": 0.06043599883956596,
+        "output_mse": 6.2401518334809225e-06,
+        "cosine_similarity": 0.987285315990448
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.13562572778957463,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.13562572778957463,
+        "output_mse": 3.9148362702690065e-06,
+        "cosine_similarity": 0.9887860417366028
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.11342940491492165,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.11342940491492165,
+        "output_mse": 4.234089828969445e-06,
+        "cosine_similarity": 0.9949852228164673
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.11342940491492165,
+        "mean_residual_nodes": 350.26851851851853,
+        "total_vec_share": 0.151535358989133,
+        "output_mse": 1.7010962665153784e-06,
+        "cosine_similarity": 0.9962437748908997
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.088579797971658,
+        "mean_residual_nodes": 319.08101851851853,
+        "total_vec_share": 0.12329284237840625,
+        "output_mse": 1.4698232462251326e-06,
+        "cosine_similarity": 0.994071900844574
+      }
+    ],
+    "cluster_correlated": [
+      {
+        "p": 0.75,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.009571566142725328,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.009571566142725328,
+        "output_mse": 0.000154813751578331,
+        "cosine_similarity": 0.9683014750480652
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.007714065830455753,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.007714065830455753,
+        "output_mse": 0.00015735271153971553,
+        "cosine_similarity": 0.9696716666221619
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.007714065830455753,
+        "mean_residual_nodes": 96.86111111111111,
+        "total_vec_share": 0.018251653014106525,
+        "output_mse": 2.19821922655683e-05,
+        "cosine_similarity": 0.9947478771209717
+      },
+      {
+        "p": 0.75,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.011562032854788604,
+        "mean_residual_nodes": 118.88657407407408,
+        "total_vec_share": 0.024495785368055023,
+        "output_mse": 1.2817465176340193e-05,
+        "cosine_similarity": 0.9966881275177002
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.03001917939584903,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.03001917939584903,
+        "output_mse": 6.54243485769257e-05,
+        "cosine_similarity": 0.9862090349197388
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.02430464616835158,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.02430464616835158,
+        "output_mse": 6.470373773481697e-05,
+        "cosine_similarity": 0.9871766567230225
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.02430464616835158,
+        "mean_residual_nodes": 175.96527777777777,
+        "total_vec_share": 0.04344803028410488,
+        "output_mse": 9.934488844010048e-06,
+        "cosine_similarity": 0.9977084398269653
+      },
+      {
+        "p": 0.85,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.019033334273499798,
+        "mean_residual_nodes": 151.59953703703704,
+        "total_vec_share": 0.035525952623668824,
+        "output_mse": 8.724203325982671e-06,
+        "cosine_similarity": 0.9977624416351318
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.059164003980933424,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.059164003980933424,
+        "output_mse": 3.2928797736531124e-05,
+        "cosine_similarity": 0.9929799437522888
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.04795050426499801,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.04795050426499801,
+        "output_mse": 3.174035009578802e-05,
+        "cosine_similarity": 0.9936633706092834
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.04795050426499801,
+        "mean_residual_nodes": 244.75925925925927,
+        "total_vec_share": 0.07457803314489711,
+        "output_mse": 4.3452828322188e-06,
+        "cosine_similarity": 0.9989804625511169
+      },
+      {
+        "p": 0.9,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.03643480818589508,
+        "mean_residual_nodes": 220.61805555555554,
+        "total_vec_share": 0.06043599883956596,
+        "output_mse": 4.720279321190901e-06,
+        "cosine_similarity": 0.9988440871238708
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA (untrained)",
+        "key_share": 0.13562572778957463,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.13562572778957463,
+        "output_mse": 1.0429283975099679e-05,
+        "cosine_similarity": 0.9977686405181885
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA (trained R16)",
+        "key_share": 0.11342940491492165,
+        "mean_residual_nodes": 0.0,
+        "total_vec_share": 0.11342940491492165,
+        "output_mse": 9.8732134574675e-06,
+        "cosine_similarity": 0.9980381727218628
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA-V (trained R16)",
+        "key_share": 0.11342940491492165,
+        "mean_residual_nodes": 350.26851851851853,
+        "total_vec_share": 0.151535358989133,
+        "output_mse": 1.4200746818460175e-06,
+        "cosine_similarity": 0.9996741414070129
+      },
+      {
+        "p": 0.95,
+        "mode": "ZHA-V + per-head p_h",
+        "key_share": 0.08598393121204917,
+        "mean_residual_nodes": 321.85185185185185,
+        "total_vec_share": 0.120998416491057,
+        "output_mse": 1.8464088498149067e-06,
+        "cosine_similarity": 0.9995567798614502
+      }
+    ]
+  }
+}

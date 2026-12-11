@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zhav"
+version = "0.1.0"
+description = "ZHA-V: Value-Residual Hierarchical Attention with Sync-Free Block-Sparse Decoding"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "torch>=2.2",
+    "numpy",
+    "matplotlib",
+    "pandas",
+    "transformers",
+    "datasets",
+    "huggingface_hub",
+    "triton; platform_system == 'Linux'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["zhav*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

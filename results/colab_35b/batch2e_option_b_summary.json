@@ -1,0 +1,733 @@
+{
+  "runs_dir": "runs",
+  "e2e_v2": [
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "dense",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 2.1937392969994107,
+      "decode_tok_per_s": 17.426798834937692,
+      "decode_tpot_ms": 57.382885375091064
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "dense",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 2.107078629996977,
+      "decode_tok_per_s": 17.366348018518476,
+      "decode_tpot_ms": 57.582630437536864
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "dense",
+      "seq_len": 65536,
+      "gen_tokens": 64,
+      "ttft_s": 4.682448495004792,
+      "decode_tok_per_s": 17.30898266633368,
+      "decode_tpot_ms": 57.773470531287785
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "flat_qsa",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 3.6496599419988343,
+      "decode_tok_per_s": 14.55908951992374,
+      "decode_tpot_ms": 68.68561379690163
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "flat_qsa",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 11.63226685999689,
+      "decode_tok_per_s": 12.848483694106646,
+      "decode_tpot_ms": 77.83019567193605
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "flat_qsa",
+      "seq_len": 65536,
+      "gen_tokens": 64,
+      "ttft_s": 41.938554268999724,
+      "decode_tok_per_s": 12.368102781119347,
+      "decode_tpot_ms": 80.8531443906304
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_gqa",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 14.599420276994351,
+      "decode_tok_per_s": 10.116581543007353,
+      "decode_tpot_ms": 98.84761920307028
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_gqa",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 40.97884794999845,
+      "decode_tok_per_s": 10.032936094397282,
+      "decode_tpot_ms": 99.67172028120785
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_gqa",
+      "seq_len": 65536,
+      "gen_tokens": 64,
+      "ttft_s": 135.33323471200129,
+      "decode_tok_per_s": 9.89629230578361,
+      "decode_tpot_ms": 101.04794493747704
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 13.87285988000076,
+      "decode_tok_per_s": 10.223290458675802,
+      "decode_tpot_ms": 97.81586506244366
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 37.837331366994476,
+      "decode_tok_per_s": 10.042382682005291,
+      "decode_tpot_ms": 99.57796189064538
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 65536,
+      "gen_tokens": 64,
+      "ttft_s": 122.53580559900001,
+      "decode_tok_per_s": 9.833215709389359,
+      "decode_tpot_ms": 101.69613171865421
+    }
+  ],
+  "e2e_c8": [
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 8.494588316003501,
+      "decode_tok_per_s": 8.750246245433944,
+      "decode_tpot_ms": 114.28249810933266
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 17.94839133200003,
+      "decode_tok_per_s": 12.180511395303265,
+      "decode_tpot_ms": 82.09835921877584
+    },
+    {
+      "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "config": "zhav_triton_meanref",
+      "seq_len": 65536,
+      "gen_tokens": 64,
+      "ttft_s": 55.16816553100216,
+      "decode_tok_per_s": 11.797072482209641,
+      "decode_tpot_ms": 84.76679290629363
+    }
+  ],
+  "e2e_qwen4": [
+    {
+      "model": "Qwen/Qwen4-35B-A3B-FP8",
+      "config": "dense",
+      "seq_len": 16384,
+      "gen_tokens": 64,
+      "ttft_s": 3.1588830659966334,
+      "decode_tok_per_s": 19.99738721636954,
+      "decode_tpot_ms": 50.006532812517435
+    },
+    {
+      "model": "Qwen/Qwen4-35B-A3B-FP8",
+      "config": "dense",
+      "seq_len": 32768,
+      "gen_tokens": 64,
+      "ttft_s": 5.28567983800167,
+      "decode_tok_per_s": 19.883825987758893,
+      "decode_tpot_ms": 50.29213193756732
+    }
+  ],
+  "ppl_c4_meanref": {
+    "zhav_meanref": {
+      "0-4K": {
+        "nll": 1.3253485557360527,
+        "ppl": 3.763496914848065,
+        "tokens": 8190
+      },
+      "4K-16K": {
+        "nll": 2.215668556590875,
+        "ppl": 9.16753607993639,
+        "tokens": 24576
+      },
+      "16K-32K": {
+        "nll": 1.759306661784649,
+        "ppl": 5.808408806181182,
+        "tokens": 32768
+      },
+      "32K-64K": {
+        "nll": 2.006902614608407,
+        "ppl": 7.4402363410335015,
+        "tokens": 65536
+      },
+      "64K-128K": {
+        "nll": 2.106795165222138,
+        "ppl": 8.221849347589549,
+        "tokens": 131072
+      },
+      "overall": {
+        "nll": 2.024177970178711,
+        "ppl": 7.569885714523909,
+        "tokens": 262142
+      }
+    }
+  },
+  "ppl_c8_meanref": {
+    "zhav_meanref": {
+      "0-4K": {
+        "nll": 1.3237793439182752,
+        "ppl": 3.7575958222561496,
+        "tokens": 8190
+      },
+      "4K-16K": {
+        "nll": 2.2156774029135704,
+        "ppl": 9.167617179277588,
+        "tokens": 24576
+      },
+      "16K-32K": {
+        "nll": 1.7573340199887753,
+        "ppl": 5.796962189951253,
+        "tokens": 32768
+      },
+      "32K-64K": {
+        "nll": 2.0035112630575895,
+        "ppl": 7.415046621719518,
+        "tokens": 65536
+      },
+      "64K-128K": {
+        "nll": 2.105768899433315,
+        "ppl": 8.213415873116618,
+        "tokens": 131072
+      },
+      "overall": {
+        "nll": 2.022522209985246,
+        "ppl": 7.557362169943171,
+        "tokens": 262142
+      }
+    }
+  },
+  "ruler13_16k_zhav_meanref_p95": {
+    "n": 104,
+    "mean_score": 0.971154,
+    "exact_rate": 0.971154,
+    "per_task": {
+      "cwe": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "fwe": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_1": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_2": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_3": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multiquery": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multivalue": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_1": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_2": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_3": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_1": {
+        "n": 8,
+        "mean_score": 0.875,
+        "exact_rate": 0.875
+      },
+      "qa_2": {
+        "n": 8,
+        "mean_score": 0.75,
+        "exact_rate": 0.75
+      },
+      "vt": {
+        "n": 8,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      }
+    },
+    "mean_decode_key_share": 0.045852,
+    "mean_prefill_key_share": 0.121883,
+    "mean_decode_total_vec_share": 0.075081,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 15.762013,
+    "mean_prompt_tokens": 15839.442308,
+    "mean_generated_tokens": 25.096154
+  },
+  "ruler13_128k_dense": {
+    "n": 13,
+    "mean_score": 1.0,
+    "exact_rate": 1.0,
+    "per_task": {
+      "cwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "fwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multiquery": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multivalue": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "vt": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      }
+    },
+    "mean_decode_key_share": 1.0,
+    "mean_prefill_key_share": 1.0,
+    "mean_decode_total_vec_share": null,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 25.166671,
+    "mean_prompt_tokens": 130485.538462,
+    "mean_generated_tokens": 24.615385
+  },
+  "ruler13_128k_qwen4": {
+    "n": 13,
+    "mean_score": 0.980769,
+    "exact_rate": 0.923077,
+    "per_task": {
+      "cwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "fwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multiquery": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multivalue": {
+        "n": 1,
+        "mean_score": 0.75,
+        "exact_rate": 0.0
+      },
+      "niah_single_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "vt": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      }
+    },
+    "mean_decode_key_share": 1.0,
+    "mean_prefill_key_share": 1.0,
+    "mean_decode_total_vec_share": null,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 34.787159,
+    "mean_prompt_tokens": 130496.384615,
+    "mean_generated_tokens": 33.923077
+  },
+  "ruler13_128k_flat_qsa": {
+    "n": 13,
+    "mean_score": 1.0,
+    "exact_rate": 1.0,
+    "per_task": {
+      "cwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "fwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multiquery": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multivalue": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "vt": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      }
+    },
+    "mean_decode_key_share": 0.015721,
+    "mean_prefill_key_share": 0.031198,
+    "mean_decode_total_vec_share": 0.015721,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 130.019065,
+    "mean_prompt_tokens": 130485.538462,
+    "mean_generated_tokens": 24.615385
+  },
+  "ruler13_128k_c8l3r4_zhav_meanref_p95": {
+    "n": 13,
+    "mean_score": 1.0,
+    "exact_rate": 1.0,
+    "per_task": {
+      "cwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "fwe": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multikey_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multiquery": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_multivalue": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "niah_single_3": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_1": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "qa_2": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "vt": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      }
+    },
+    "mean_decode_key_share": 0.08752,
+    "mean_prefill_key_share": 0.158666,
+    "mean_decode_total_vec_share": 0.11636,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 218.806716,
+    "mean_prompt_tokens": 130485.538462,
+    "mean_generated_tokens": 24.615385
+  },
+  "lbv2_flat_qsa": {
+    "n": 16,
+    "mean_score": 0.25,
+    "exact_rate": 0.25,
+    "per_task": {
+      "Code Repository Understanding|easy": {
+        "n": 2,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "Long In-context Learning|easy": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Long In-context Learning|hard": {
+        "n": 2,
+        "mean_score": 0.5,
+        "exact_rate": 0.5
+      },
+      "Long-dialogue History Understanding|hard": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Multi-Document QA|easy": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Multi-Document QA|hard": {
+        "n": 2,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Single-Document QA|easy": {
+        "n": 3,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Single-Document QA|hard": {
+        "n": 4,
+        "mean_score": 0.25,
+        "exact_rate": 0.25
+      }
+    },
+    "mean_decode_key_share": 0.024657,
+    "mean_prefill_key_share": 0.048324,
+    "mean_decode_total_vec_share": 0.024657,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 175.327812,
+    "mean_prompt_tokens": 132821.9375,
+    "mean_generated_tokens": 53.125
+  },
+  "lbv2_c8l3r4_zhav_meanref_p95": {
+    "n": 14,
+    "mean_score": 0.428571,
+    "exact_rate": 0.428571,
+    "per_task": {
+      "Code Repository Understanding|easy": {
+        "n": 2,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "Long In-context Learning|easy": {
+        "n": 1,
+        "mean_score": 1.0,
+        "exact_rate": 1.0
+      },
+      "Long In-context Learning|hard": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Long-dialogue History Understanding|hard": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Multi-Document QA|easy": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Multi-Document QA|hard": {
+        "n": 1,
+        "mean_score": 0.0,
+        "exact_rate": 0.0
+      },
+      "Single-Document QA|easy": {
+        "n": 3,
+        "mean_score": 0.333333,
+        "exact_rate": 0.333333
+      },
+      "Single-Document QA|hard": {
+        "n": 4,
+        "mean_score": 0.5,
+        "exact_rate": 0.5
+      }
+    },
+    "mean_decode_key_share": 0.046099,
+    "mean_prefill_key_share": 0.110089,
+    "mean_decode_total_vec_share": 0.06589,
+    "max_dense_fallbacks": 0,
+    "mean_elapsed_seconds": 283.327423,
+    "mean_prompt_tokens": 133626.5,
+    "mean_generated_tokens": 51.0
+  }
+}

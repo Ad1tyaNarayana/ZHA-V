@@ -1,0 +1,156 @@
+{
+  "ruler13_16k_zha_p80.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.8233,
+    "decode_key_share": 0.004941,
+    "decode_total_vec_share": 0.004941,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 0.9667,
+      "fwe": 0.9444,
+      "niah_multikey_1": 0.8333,
+      "niah_multikey_2": 0.6667,
+      "niah_multikey_3": 0.6667,
+      "niah_multiquery": 0.9167,
+      "niah_multivalue": 0.875,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 0.8333,
+      "qa_1": 0.5,
+      "qa_2": 0.5,
+      "vt": 1.0
+    }
+  },
+  "ruler13_16k_zhav_p80.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.8462,
+    "decode_key_share": 0.003639,
+    "decode_total_vec_share": 0.011466,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.6667,
+      "niah_multikey_3": 0.5,
+      "niah_multiquery": 0.9167,
+      "niah_multivalue": 0.9167,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 0.8333,
+      "qa_1": 0.6667,
+      "qa_2": 0.5,
+      "vt": 1.0
+    }
+  },
+  "ruler13_16k_zhav_meanref_p80.jsonl": {
+    "prompt_count": 78,
+    "overall_accuracy": 0.9038,
+    "decode_key_share": 0.003793,
+    "decode_total_vec_share": 0.011924,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 0.8333,
+      "niah_multikey_3": 0.8333,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 0.9167,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 0.6667,
+      "qa_2": 0.5,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_dense.jsonl": {
+    "prompt_count": 39,
+    "overall_accuracy": 1.0,
+    "decode_key_share": 1.0,
+    "decode_total_vec_share": 1.0,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 1.0,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_flat_qsa.jsonl": {
+    "prompt_count": 39,
+    "overall_accuracy": 1.0,
+    "decode_key_share": 0.031612,
+    "decode_total_vec_share": 0.031612,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 1.0,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_zha_p95.jsonl": {
+    "prompt_count": 39,
+    "overall_accuracy": 1.0,
+    "decode_key_share": 0.037083,
+    "decode_total_vec_share": 0.037083,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 1.0,
+      "vt": 1.0
+    }
+  },
+  "ruler13_64k_zhav_p95.jsonl": {
+    "prompt_count": 39,
+    "overall_accuracy": 1.0,
+    "decode_key_share": 0.03449,
+    "decode_total_vec_share": 0.057412,
+    "dense_fallbacks": 0,
+    "per_task": {
+      "cwe": 1.0,
+      "fwe": 1.0,
+      "niah_multikey_1": 1.0,
+      "niah_multikey_2": 1.0,
+      "niah_multikey_3": 1.0,
+      "niah_multiquery": 1.0,
+      "niah_multivalue": 1.0,
+      "niah_single_1": 1.0,
+      "niah_single_2": 1.0,
+      "niah_single_3": 1.0,
+      "qa_1": 1.0,
+      "qa_2": 1.0,
+      "vt": 1.0
+    }
+  }
+}
